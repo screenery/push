@@ -33,7 +33,7 @@ cannot pass.
 | --- | --- | --- |
 | `project` | — | `{org}/{project}`. Required. One repository may feed several projects; this is what routes the build. |
 | `path` | `test-results` | Directory of screenshots, walked recursively. |
-| `version` | `0.4.0` | The `screenery` npm version to run. |
+| `version` | `0.5.0` | The `screenery` npm version to run. |
 | `api-url` | — | Control plane origin, for a non-default deployment. |
 | `oidc-audience` | — | What the OIDC token is minted for. Derived from `api-url` when unset. |
 | `force` | `false` | Promote even when the channel is ahead (spec §6). |
